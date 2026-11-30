@@ -6,6 +6,8 @@ printf("Erreur pendant ouverture du fichier.\n") ;
 return ;
 }
 char ligne[512] ;
+while(fgets(ligne, sizeof(ligne), f) != NULL){
+}
 
 fclose(fichier) ;
 
