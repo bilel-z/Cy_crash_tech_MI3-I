@@ -7,13 +7,7 @@ return ;
 }
 char ligne[512] ;
 while(fgets(ligne, sizeof(ligne), f) != NULL){ //on récupère ligne par ligne
-char colonne[256] ;
-int i = 0 ;
-while(ligne[i] != ';' && ligne[i] != '\0'){
-colonne[i] = ligne[i] ;
-i++ ;
-}
-colonne[i] = '\0'
+char *colonne = strtok(ligne, ";") ; // on définit la colonne comme morceau de ligne
 }
 
 fclose(fichier) ;
