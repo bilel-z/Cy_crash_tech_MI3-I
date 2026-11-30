@@ -5,4 +5,7 @@ if(F == NULL){ // vérification
 printf("Erreur pendant ouverture du fichier.\n") ;
 return ;
 }
+
+fclose(fichier) ;
+
 }
