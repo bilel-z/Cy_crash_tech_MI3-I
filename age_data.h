@@ -5,7 +5,7 @@ if(F == NULL){ // vérification
 printf("Erreur pendant ouverture du fichier.\n") ;
 return ;
 }
-
+char ligne[512] ;
 
 fclose(fichier) ;
 
