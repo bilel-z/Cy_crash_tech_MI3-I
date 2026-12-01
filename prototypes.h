@@ -13,3 +13,9 @@ int gender ;
 int birth_year ;
 int purpose ;
 } accident ;
+typedef struct NAge{ // structure potentiel pour age_data.h 
+int age ;
+int type_de_personnes ;
+int genre ;
+struct NAge *suivant ;
+} NAge ;
