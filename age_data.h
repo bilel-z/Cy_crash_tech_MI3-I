@@ -1,6 +1,6 @@
 #include "prototypes.h"
 void age_data(char *fichier){
-FILE *f = fopen(fichier, r) ; // ouverture du fichier en mode lecture 
+FILE *f = fopen(fichier, "r") ; // ouverture du fichier en mode lecture 
 if(F == NULL){ // vérification 
 printf("Erreur pendant ouverture du fichier.\n") ;
 return ;
