@@ -25,3 +25,8 @@ typedef struct{
     int gravité;
 }victime;
 
+
+FILE* ouvrirFichier(char* nom_fichier) {
+void fermerFichier(FILE* fichier){
+int estVide(char *s) {
+char* lireLigne(FILE* fichier)
