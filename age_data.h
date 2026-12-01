@@ -8,6 +8,9 @@ return ;
 char ligne[512] ;
 while(fgets(ligne, sizeof(ligne), f) != NULL){ //on récupère ligne par ligne
 char *colonne = strtok(ligne, ";") ; // on définit la colonne comme morceau de ligne
+while(colonne != NULL) { // Traitement de la colonne
+colonne = strtok(NULL, ";");
+}
 }
 
 fclose(f) ;
