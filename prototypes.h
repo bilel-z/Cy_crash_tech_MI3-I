@@ -9,4 +9,6 @@ int genre ;
 struct NAccident *suivant ;
 } NAccident ;
 typedef struct NAge{ // structure qui représente un âge des victimes d'accidents et qui contient les caractéristiques des victimes de cet âge
+int age ;
+struct age *suivant ;
 }
