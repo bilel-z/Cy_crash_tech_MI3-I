@@ -29,6 +29,7 @@ switch(indice){ // on remplit les variables avec les colonnes qui leur correspon
   annee_naissance = atoi(colonne) ;
   break ;
 }
+indice++ ;
 colonne = strtok(NULL, ";");
 }
 }
