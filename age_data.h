@@ -44,7 +44,7 @@ nouveau->genre = genre ;
 nouveau->suivant = liste ;
 liste = nouveau ;
 }
-// on a obtenu une liste chainée où chaque chainon a les caractéristiques qui nous interesse dans un accident
+// on a obtenu une liste chainée où chaque chainon est un âge avec les caractéristiques qui nous interesse 
 
 fclose(f) ;
 }
