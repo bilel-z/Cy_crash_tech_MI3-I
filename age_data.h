@@ -8,6 +8,10 @@ return ;
 char ligne[512] ;
 NAge *liste = NULL ; // début liste chaînéé 
 while(fgets(ligne, sizeof(ligne), f) != NULL){ //on récupère ligne par ligne
+int annee = 0 ;
+int type = 0 ;
+int genre = 0 ;
+int annee_naissance = 0 ;
 char *colonne = strtok(ligne, ";") ; // on définit la colonne comme morceau de ligne
 while(colonne != NULL) { // Traitement de la colonne
 colonne = strtok(NULL, ";");
