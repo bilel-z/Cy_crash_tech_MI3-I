@@ -33,6 +33,11 @@ indice++ ;
 colonne = strtok(NULL, ";");
 }
 int age = annee - annee_naissance ;
+NAge *nouveau = malloc(sizeof(NAge)) ;
+if(nouveau == NULL){
+fclose(f) ;
+return ;
+}
 }
 
 fclose(f) ;
