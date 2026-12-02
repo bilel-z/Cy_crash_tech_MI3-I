@@ -6,6 +6,7 @@ printf("Erreur pendant ouverture du fichier.\n") ;
 return ;
 }
 char ligne[512] ;
+NAge *liste = NULL ; // début liste chaînéé 
 while(fgets(ligne, sizeof(ligne), f) != NULL){ //on récupère ligne par ligne
 char *colonne = strtok(ligne, ";") ; // on définit la colonne comme morceau de ligne
 while(colonne != NULL) { // Traitement de la colonne
