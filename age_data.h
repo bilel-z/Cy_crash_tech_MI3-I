@@ -38,6 +38,9 @@ if(nouveau == NULL){
 fclose(f) ;
 return ;
 }
+nouveau->age = age ;
+nouveau->type_de_personnes = type ;
+nouveau->genre = genre ;
 }
 
 fclose(f) ;
