@@ -14,7 +14,10 @@ int genre = 0 ;
 int annee_naissance = 0 ;
 int indice = 0 ; //indice sera utile pour le switch plus tard
 char *colonne = strtok(ligne, ";") ; // on définit la colonne comme morceau de ligne
-while(colonne != NULL) { // Traitement de la colonne
+while(colonne != NULL) { // on récupère colonne par colonne
+switch(indice){
+
+}
 colonne = strtok(NULL, ";");
 }
 }
