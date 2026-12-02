@@ -6,7 +6,7 @@ printf("Erreur pendant ouverture du fichier.\n") ;
 return ;
 }
 char ligne[512] ;
-NAge *liste = NULL ; // début liste chaînéé 
+NAge *liste = NULL ; // début liste chaînéé où chaque chainon est un âge
 while(fgets(ligne, sizeof(ligne), f) != NULL){ //on récupère ligne par ligne
 int annee = 0 ;
 int type = 0 ;
