@@ -19,6 +19,15 @@ switch(indice){
   case 0 :
   annee = atoi(colonne) ;
   break ;
+  case 4 :
+  type = atoi(colonne) ;
+  break ;
+  case 6 :
+  genre = atoi(colonne) ;
+  break ;
+  case 7 :
+  annee_naissance = atoi(colonne) ;
+  break ;
 }
 colonne = strtok(NULL, ";");
 }
