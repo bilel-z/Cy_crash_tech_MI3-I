@@ -41,6 +41,8 @@ return ;
 nouveau->age = age ;
 nouveau->type_de_personnes = type ;
 nouveau->genre = genre ;
+nouveau->suivant = liste ;
+liste = nouveau ;
 }
 
 fclose(f) ;
