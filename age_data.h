@@ -32,6 +32,7 @@ switch(indice){ // on remplit les variables avec les colonnes qui leur correspon
 indice++ ;
 colonne = strtok(NULL, ";");
 }
+int age = annee - annee_naissance ;
 }
 
 fclose(f) ;
