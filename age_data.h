@@ -6,7 +6,7 @@ printf("Erreur pendant ouverture du fichier.\n") ;
 return ;
 }
 char ligne[512] ;
-NAge *liste = NULL ; // début liste chaînéé où chaque chainon est un âge
+NAccident *liste = NULL ; // début liste chaînéé où chaque chainon est un accident
 while(fgets(ligne, sizeof(ligne), f) != NULL){ //on récupère ligne par ligne
 int annee = 0 ;
 int type = 0 ;
@@ -33,7 +33,7 @@ indice++ ;
 colonne = strtok(NULL, ";");
 }
 int age = annee - annee_naissance ;
-NAge *nouveau = malloc(sizeof(NAge)) ;
+NAccident *nouveau = malloc(sizeof(NAccident)) ;
 if(nouveau == NULL){
 fclose(f) ;
 return ;
@@ -44,7 +44,7 @@ nouveau->genre = genre ;
 nouveau->suivant = liste ;
 liste = nouveau ;
 }
-// on a obtenu une liste chainée où chaque chainon a un âge avec les caractéristiques qui nous interesse 
-// il faut donc faire une liste chainée où chaque chainon est un âge
+// on a obtenu une liste chainée où chaque chainon est un accident avec l'âge et les autres caractéristiques qui nous interesse 
+// il faut donc faire une liste chainée où chaque chainon est un âge avec les caractéristiques moyennes associées à cet âge pour les accidents
 fclose(f) ;
 }
