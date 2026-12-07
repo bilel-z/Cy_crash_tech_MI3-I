@@ -114,5 +114,6 @@ liste2 = nouveau2;
 liste = liste->suivant;
 }
 // Maintenant nous allons demander ce que l'utilisateur veut faire avec ces données
+printf("Que voulez-vous savoir ?\n") ;
 fclose(f) ;
 }
