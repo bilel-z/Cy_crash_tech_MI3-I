@@ -113,6 +113,10 @@ liste2 = nouveau2;
 // Passage au maillon suivant de NAccident
 liste = liste->suivant;
 }
+while(liste != NULL){
+free(liste) ;
+liste = liste->suivant ;
+}
 // Maintenant nous allons demander ce que l'utilisateur veut faire avec ces données
 printf("Que voulez-vous savoir ?\n") ;
 int sa ;
