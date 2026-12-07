@@ -112,5 +112,6 @@ liste2 = nouveau2;
 // Passage au maillon suivant de NAccident
 liste = liste->suivant;
 }
+// Maintenant nous allons demander ce que l'utilisateur veut faire avec ces données
 fclose(f) ;
 }
