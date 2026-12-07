@@ -98,6 +98,8 @@ temp = temp->suivant;
 // Création du nouveau maillon NAge
 NAge *nouveau2 = malloc(sizeof(NAge));
 if (nouveau2 == NULL) {
+free(liste) ;
+free(liste2) ;
 fclose(f);
 return;
 }
