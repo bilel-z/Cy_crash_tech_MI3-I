@@ -6,6 +6,7 @@ printf("Erreur pendant ouverture du fichier.\n") ;
 return ;
 }
 char ligne[512] ;
+fgets(ligne, sizeof(ligne), f) ; // on récupère la 1ère ligne celle où il y a les noms des colonnes
 NAccident *liste = NULL ; // début liste chaînéé où chaque chainon est un accident
 while(fgets(ligne, sizeof(ligne), f) != NULL){ //on récupère ligne par ligne
 int annee = 0 ;
