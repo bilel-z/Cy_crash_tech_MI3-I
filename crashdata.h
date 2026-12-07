@@ -11,7 +11,7 @@ typedef struct{
 }avl_crash;
 
 typedef struct{
-    char vehicule[16];
+    char vehicule[4];
     int purpose;
     struct vehicule*pnext;
     victime*pListevictimes;
