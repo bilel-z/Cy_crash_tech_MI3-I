@@ -56,3 +56,97 @@ char* lireLigne(FILE* fichier) {
     buffer[position] = '\0';
     return buffer;
 }
+
+/* ---------- Utilitaires AVL ---------- */
+
+static int max(int a, int b) { return a > b ? a : b; }
+static int min(int a, int b) { return a < b ? a : b; }
+
+ avl_crash* creerNoeud(long long id_accident) {
+    avl_crash* n = malloc(sizeof(avl_crash));
+    if (n == NULL) exit(103);
+    n->id_accident = id_accident;
+    n->equilibre = 0;
+    n->pGauche = NULL;
+    n->pDroit = NULL;
+    n->pListeVehicules = NULL;
+    return n;
+}
+
+avl_crash* rotationGauche(avl_crash* a) {
+    avl_crash* pivot = a->pDroit;
+    int eq_a = a->equilibre, eq_p = pivot->equilibre;
+    a->pDroit = pivot->pGauche;
+    pivot->pGauche = a;
+    a->equilibre = eq_a - max(eq_p, 0) - 1;
+    pivot->equilibre = min(min(eq_a - 2, eq_a + eq_p - 2), eq_p - 1);
+    return pivot;
+}
+
+avl_crash* rotationDroite(avl_crash* a) {
+    avl_crash* pivot = a->pGauche;
+    int eq_a = a->equilibre, eq_p = pivot->equilibre;
+    a->pGauche = pivot->pDroit;
+    pivot->pDroit = a;
+    a->equilibre = eq_a - min(eq_p, 0) + 1;
+    pivot->equilibre = max(max(eq_a + 2, eq_a + eq_p + 2), eq_p + 1);
+    return pivot;
+}
+
+ avl_crash* doubleRotationGauche(avl_crash* a) {
+    a->pDroit = rotationDroite(a->pDroit);
+    return rotationGauche(a);
+}
+
+avl_crash* doubleRotationDroite(avl_crash* a) {
+    a->pGauche = rotationGauche(a->pGauche);
+    return rotationDroite(a);
+}
+
+avl_crash* equilibrerAVL(avl_crash* a) {
+    if (a->equilibre >= 2) {
+        if (a->pDroit->equilibre >= 0) return rotationGauche(a);
+        return doubleRotationGauche(a);
+    }
+    if (a->equilibre <= -2) {
+        if (a->pGauche->equilibre <= 0) return rotationDroite(a);
+        return doubleRotationDroite(a);
+    }
+    return a;
+}
+
+/* h = variation de hauteur apres insertion */
+static avl_crash* insererAVL(avl_crash* a, long long id_accident, int* h) {
+    if (a == NULL) {
+        *h = 1;
+        return creerNoeud(id_accident);
+    }
+    if (id_accident < a->id_accident) {
+        a->pGauche = insererAVL(a->pGauche, id_accident, h);
+        *h = -*h;
+    } else if (id_accident > a->id_accident) {
+        a->pDroit = insererAVL(a->pDroit, id_accident, h);
+    } else {
+        *h = 0;
+        return a;
+    }
+    if (*h != 0) {
+        a->equilibre += *h;
+        a = equilibrerAVL(a);
+        *h = (a->equilibre == 0) ? 0 : 1;
+    }
+    return a;
+}
+
+avl_crash* rechercherAccident(avl_crash* racine, long long id_accident) {
+    while (racine != NULL) {
+        if (id_accident == racine->id_accident) return racine;
+        racine = (id_accident < racine->id_accident) ? racine->pGauche : racine->pDroit;
+    }
+    return NULL;
+}
+
+long long calculerIdAccident(int annee, long long collision_id) {
+    return (long long)annee * 100000000LL + collision_id;
+}
+
