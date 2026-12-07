@@ -115,6 +115,8 @@ liste = liste->suivant;
 }
 // Maintenant nous allons demander ce que l'utilisateur veut faire avec ces données
 printf("Que voulez-vous savoir ?\n") ;
-printf("Voulez vous consulter des statistiques sur le genre par âge (dans ce cas rentrer 0), des statistiques sur le type de personnes par âge (dans ce cas rentré 1) ou bien souhaitez vous les 2 en même temps (dans ce cas rentré 2) ?\n") ;
+int sa ;
+printf("Voulez vous consulter des statistiques sur le genre par âge (dans ce cas rentré 0), des statistiques sur le type de personnes par âge (dans ce cas rentré 1) ou bien souhaitez vous les 2 en même temps (dans ce cas rentré 2) ?\n") ;
+scanf("%d", &sa) ;
 fclose(f) ;
 }
