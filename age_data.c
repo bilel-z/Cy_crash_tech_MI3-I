@@ -98,8 +98,6 @@ temp = temp->suivant;
 // Création du nouveau maillon NAge
 NAge *nouveau2 = malloc(sizeof(NAge));
 if (nouveau2 == NULL) {
-free(liste) ;
-free(liste2) ;
 fclose(f);
 return;
 }
@@ -114,11 +112,6 @@ nouveau2->suivant = liste2;
 liste2 = nouveau2;
 // Passage au maillon suivant de NAccident
 liste = liste->suivant;
-}
-while(liste != NULL){
-NAccident *temp = liste ;
-liste = liste->suivant ;
-free(temp) ;
 }
 // Maintenant nous allons demander ce que l'utilisateur veut faire avec ces données
 fclose(f) ;
