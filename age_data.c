@@ -46,9 +46,71 @@ liste = nouveau ;
 }
 // on a obtenu une liste chainée où chaque chainon est un accident avec l'âge et les autres caractéristiques qui nous interesse 
 // il faut donc faire une liste chainée où chaque chainon est un âge avec les caractéristiques moyennes associées à cet âge pour les accidents
-NAge *liste2 = NULL ;
-while(liste != NULL){
-int a = liste->age ;
+NAge *liste2 = NULL;
+while (liste != NULL) {
+int a = liste->age;
+// Vérifier si cet âge existe déjà dans liste2
+int existe = 0;
+NAge *recherche = liste2;
+while (recherche != NULL) {
+if (recherche->age == a) {
+existe = 1;
+break;
+}
+recherche = recherche->suivant;
+}
+// Si cet âge existe déjà, on passe au maillon suivant
+if (existe == 1) {
+liste = liste->suivant;
+continue;
+}
+// Initialisation des compteurs
+int countf = 0;
+int counth = 0;
+int countc = 0;
+int countpr = 0;
+int countpn = 0;
+int countpe = 0;
+// Parcours de la première liste pour compter les victimes du même âge
+NAccident *temp = liste;
+while (temp != NULL) {
+if (a == temp->age) {
+if (temp->genre == 2) {
+countf++;
+}
+else if (temp->genre == 1) {
+counth++;
+}
+if (temp->type_de_personnes == 1) {
+countc++;
+}
+else if (temp->type_de_personnes == 2) {
+countpr++;
+}
+else if (temp->type_de_personnes == 3) {
+countpn++;
+}
+countpe++;
+}
+temp = temp->suivant;
+}
+// Création du nouveau maillon NAge
+NAge *nouveau2 = malloc(sizeof(NAge));
+if (nouveau2 == NULL) {
+fclose(f);
+return;
+}
+nouveau2->age = a;
+nouveau2->nb_personnes = countpe;
+nouveau2->nb_femmes = countf;
+nouveau2->nb_hommes = counth;
+nouveau2->nb_conducteurs = countc;
+nouveau2->nb_passagers = countpr;
+nouveau2->nb_pietons = countpn;
+nouveau2->suivant = liste2;
+liste2 = nouveau2;
+// Passage au maillon suivant de NAccident
+liste = liste->suivant;
 }
 fclose(f) ;
 }
