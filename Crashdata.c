@@ -149,4 +149,37 @@ avl_crash* rechercherAccident(avl_crash* racine, long long id_accident) {
 long long calculerIdAccident(int annee, long long collision_id) {
     return (long long)annee * 100000000LL + collision_id;
 }
-
+vehicule*TrouverouAjoutervehicule(avl_crash*acc,char*id_veh,int purpose){
+  vehicule*v=acc->pListeVehicules;
+  while (v!=NULL){
+    if(strcmp(id_veh,v->vehicule)==0){
+      if(v->purpose<=0 && purpose>=0){
+        v->purpose=purpose;
+        }
+      return v;
+      v=v->pnext
+    }
+  v=malloc(sizeof(vehicule));
+  if (v==NULL)
+    exit(3);
+  }
+  strncpy(id_veh,v->vehicule,sizeof(vehicule));
+  v->vehicule[sizeof(v->vehicule)]='/0';
+  v->pListevictimes=NULL;
+  v->purpose=purpose;
+  v->pNext=acc->pListeVehicules;
+  acc->pListeVehicules=v;
+  return v;
+}
+  void AjouterVictime(vehicule*v,int type,int genre,int age, int gravité){
+  victime*n=malloc(sizeof(victime));
+  if (n==NULL){
+    exit(4);
+  }
+  n->type=type;
+  n->genre=genre;
+  n->age=age;
+  n->gravité=gravité;
+  n->pNext=v->pListeVictimes;
+  v->pListeVictimes=n;
+  }
