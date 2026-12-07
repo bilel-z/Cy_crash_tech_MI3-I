@@ -25,8 +25,12 @@ typedef struct{
     int gravité;
 }victime;
 
-
+/*Fichiers*/
 FILE* ouvrirFichier(char* nom_fichier) {
 void fermerFichier(FILE* fichier){
 int estVide(char *s) {
 char* lireLigne(FILE* fichier)
+
+/*AVL*/
+long long calculerIdAccident(int annee, long long collision_id);
+avl_crash* rechercherAccident(avl_crash* racine, long long id_accident);
