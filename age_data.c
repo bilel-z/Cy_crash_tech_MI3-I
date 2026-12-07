@@ -48,6 +48,7 @@ liste = nouveau ;
 // il faut donc faire une liste chainée où chaque chainon est un âge avec les caractéristiques moyennes associées à cet âge pour les accidents
 NAge *liste2 = NULL ;
 while(liste != NULL){
+int a = liste->age ;
 }
 fclose(f) ;
 }
