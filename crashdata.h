@@ -3,7 +3,7 @@
 #include <stdio.h>
 #include <stdlib.h>
 typedef struct{
-    int id;
+    long long id_accident;
     int equilibre;
     struct avl_crash* pGauche;
     struct avl_crash* pDroit;
@@ -11,7 +11,7 @@ typedef struct{
 }avl_crash;
 
 typedef struct{
-    int vehicule;
+    char vehicule[16];
     int purpose;
     struct vehicule*pnext;
     victime*pListevictimes;
