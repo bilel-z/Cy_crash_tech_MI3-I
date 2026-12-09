@@ -36,6 +36,11 @@ colonne = strtok(NULL, ";");
 int age = annee - annee_naissance ;
 NAccident *nouveau = malloc(sizeof(NAccident)) ;
 if(nouveau == NULL){
+while(liste != NULL){
+NAccident *temp = liste ;
+liste = liste->suivant ;
+free(temp) ;
+}
 fclose(f) ;
 return ;
 }
