@@ -139,5 +139,17 @@ parcours = parcours->suivant ;
 if(trouve == 0){
 printf("Cette âge n'existe pas.\n") ;
 }
+else if(sa == 0){
+// données sur le genre
+}
+else if(sa == 1){
+//données sur le type de personnes
+}
+else if(sa == 2){
+//données sur le genre et le type de personnes
+}
+else{
+printf("Choix invalide.\n") ;
+}
 fclose(f) ;
 }
