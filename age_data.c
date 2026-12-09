@@ -52,6 +52,7 @@ liste = nouveau ;
 }
 // on a obtenu une liste chainée où chaque chainon est un accident avec l'âge et les autres caractéristiques qui nous interesse 
 // il faut donc faire une liste chainée où chaque chainon est un âge avec les caractéristiques moyennes associées à cet âge pour les accidents
+NAccident *debut_liste = liste ;
 NAge *liste2 = NULL;
 while (liste != NULL) {
 int a = liste->age;
@@ -117,6 +118,11 @@ nouveau2->suivant = liste2;
 liste2 = nouveau2;
 // Passage au maillon suivant de NAccident
 liste = liste->suivant;
+}
+while(debut_liste != NULL){
+NAccident *temp = debut_liste ;
+debut_liste = debut_liste->suivant ;
+free(temp) ;
 }
 // Maintenant nous allons demander ce que l'utilisateur veut faire avec ces données
 printf("Que voulez-vous savoir ?\n") ;
