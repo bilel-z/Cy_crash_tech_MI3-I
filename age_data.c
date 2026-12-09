@@ -123,7 +123,7 @@ int sa ;
 printf("Voulez vous consulter des statistiques sur le genre par âge (dans ce cas rentré 0), des statistiques sur le type de personnes par âge (dans ce cas rentré 1) ou bien souhaitez vous les 2 en même temps (dans ce cas rentré 2) ?\n") ;
 scanf("%d", &sa) ;
 int age_choisi ;
-printf("Rentré un âge.\n") ;
+printf("Rentrez un âge.\n") ;
 scanf("%d", &age_choisi) ;
 fclose(f) ;
 }
