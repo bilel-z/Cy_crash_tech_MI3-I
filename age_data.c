@@ -125,5 +125,16 @@ scanf("%d", &sa) ;
 int age_choisi ;
 printf("Rentrez un âge.\n") ;
 scanf("%d", &age_choisi) ;
+NAge *parcours = liste2 ;
+NAge age_stats ;
+int trouve = 0 ;
+while(parcours != NULL){
+if(parcours->age == age_choisi){
+age_stats = *parcours ;
+trouve = 1 ;
+break ;
+}
+parcours = parcours->suivant ;
+}
 fclose(f) ;
 }
