@@ -104,6 +104,16 @@ temp = temp->suivant;
 // Création du nouveau maillon NAge
 NAge *nouveau2 = malloc(sizeof(NAge));
 if (nouveau2 == NULL) {
+while(debut_liste != NULL){
+NAccident *temp = debut_liste ;
+debut_liste = debut_liste->suivant;
+free(temp);
+}
+while(liste2 != NULL){
+NAge *temp = liste2;
+liste2 = liste2->suivant;
+free(temp)
+}
 fclose(f);
 return;
 }
