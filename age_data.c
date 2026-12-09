@@ -136,5 +136,8 @@ break ;
 }
 parcours = parcours->suivant ;
 }
+if(trouve == 0){
+printf("Cette âge n'existe pas.\n") ;
+}
 fclose(f) ;
 }
