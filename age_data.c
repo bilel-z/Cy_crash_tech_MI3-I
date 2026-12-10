@@ -183,6 +183,11 @@ printf("Chez les %d ans : %.2f%% de conducteurs, %.2f%% de passagers et %.2f%% d
 }
 else if(sa == 2){
 //données sur le genre et le type de personnes
+if(age_stats->nb_personnes == 0){
+printf("Aucune donnee disponible sur le genre pour cet age.\n");
+}
+else{
+}
 }
 else{
 printf("Choix invalide.\n") ;
