@@ -157,7 +157,6 @@ if(trouve == 0){
 printf("Cette âge n'existe pas.\n") ;
 }
 else if(sa == 0){
-// données sur le genre
 int nb_genre = age_stats.nb_femmes + age_stats.nb_hommes;
 if (nb_genre == 0) {
 printf("Aucune donnee disponible sur le genre pour cet age.\n");
