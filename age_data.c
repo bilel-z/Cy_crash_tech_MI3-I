@@ -175,6 +175,10 @@ if (nb_types == 0) {
 printf("Aucune donnee disponible sur le genre pour cet age.\n");
 }
 else{
+float percent_conducteurs = (float) age_stats.nb_conducteurs / nb_types * 100;
+float percent_passagers = (float) age_stats.nb_passagers / nb_types * 100;
+float percent_pietons = (float) age_stats.nb_pietons / nb_types * 100;
+printf("Chez les %d ans : %.2f%% de conducteurs, %.2f%% de passagers et %.2f%% de pietons.\n", age_choisi, percent_conducteurs, percent_passagers, percent_pietons);
 }
 }
 else if(sa == 2){
