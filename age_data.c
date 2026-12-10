@@ -165,7 +165,7 @@ printf("Aucune donnee disponible sur le genre pour cet age.\n");
 else {
 float percent_hommes = (float) age_stats.nb_hommes / nb_genre * 100;
 float percent_femmes = (float) age_stats.nb_femmes / nb_genre * 100;
-printf("Chez les %d ans, il y a %.2f%% d'hommes ""et %.2f%% de femmes.\n", age_choisi, percent_hommes, percent_femmes);
+printf("Chez les %d ans, il y a %.2f%% d'hommes et %.2f%% de femmes.\n", age_choisi, percent_hommes, percent_femmes);
 }
 }
 }
