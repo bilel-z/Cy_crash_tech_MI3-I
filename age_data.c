@@ -174,6 +174,8 @@ int nb_types = age_stats.nb_conducteurs + age_stats.nb_passagers + age_stats.nb_
 if (nb_types == 0) {
 printf("Aucune donnee disponible sur le genre pour cet age.\n");
 }
+else{
+}
 }
 else if(sa == 2){
 //données sur le genre et le type de personnes
