@@ -170,6 +170,7 @@ printf("Chez les %d ans, il y a %.2f%% d'hommes et %.2f%% de femmes.\n", age_cho
 }
 else if(sa == 1){
 //données sur le type de personnes
+int nb_types = age_stats.nb_conducteurs + age_stats.nb_passagers + age_stats.nb_pietons;
 }
 else if(sa == 2){
 //données sur le genre et le type de personnes
