@@ -301,6 +301,12 @@ float percent_hommes_conducteurs = (float) age_stats.nb_hommes_passagers / nb_ca
 float percent_femmes_conducteurs = (float) age_stats.nb_passagers / nb_carac_precises * 100;
 printf("Chez les %d ans : %.2f%% de passagers femmes, %.2f%% de passagers hommes.\n", age_choisi, percent_femmes_passagers, percent_hommes_passagers);
 }
+else if(nb_genre == 0 || nb_types == 3){
+float percent_hommes_conducteurs = (float) age_stats.nb_hommes_pietons / nb_carac_precises * 100;
+float percent_femmes_conducteurs = (float) age_stats.nb_pietons / nb_carac_precises * 100;
+printf("Chez les %d ans : %.2f%% de pietons femmes, %.2f%% de pietons hommes.\n", age_choisi, percent_femmes_pietons, percent_hommes_pietons);
+}
+
 }
 }
 else{
