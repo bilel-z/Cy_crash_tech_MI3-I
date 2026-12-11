@@ -195,11 +195,34 @@ if (nb_types == 0) {
 printf("Aucune donnee disponible sur le genre pour cet age.\n");
 }
 else{
-
+int filtre_type;
+printf("Choisissez un type de personne :\n");
+printf("0 - Tous\n");
+printf("1 - Conducteurs\n");
+printf("2 - Passagers\n");
+printf("3 - Pietons\n");
+scanf("%d", &filtre_type);
+if(filtre_type == 0) {
 float percent_conducteurs = (float) age_stats.nb_conducteurs / nb_types * 100;
 float percent_passagers = (float) age_stats.nb_passagers / nb_types * 100;
 float percent_pietons = (float) age_stats.nb_pietons / nb_types * 100;
 printf("Chez les %d ans : %.2f%% de conducteurs, %.2f%% de passagers et %.2f%% de pietons.\n", age_choisi, percent_conducteurs, percent_passagers, percent_pietons);
+}
+else if (filtre_type == 1) {
+float percent_conducteurs = (float) age_stats.nb_conducteurs / nb_types * 100;
+printf("Chez les %d ans : %.2f%% de conducteurs.\n", age_choisi, percent_conducteurs);
+}
+else if (filtre_type == 2) {
+float percent_passagers = (float) age_stats.nb_passagers / nb_types * 100;
+printf("Chez les %d ans : %.2f%% de passagers.\n", age_choisi, percent_passagers);
+}
+else if (filtre_type == 3) {
+float percent_pietons = (float) age_stats.nb_pietons / nb_types * 100;
+printf("Chez les %d ans : %.2f%% de pietons.\n", age_choisi, percent_pietons);
+}
+else {
+printf("Choix invalide.\n");
+}
 }
 }
 else if(sa == 2){
