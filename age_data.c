@@ -231,7 +231,7 @@ if(age_stats->nb_personnes == 0){
 printf("Aucune donnee disponible sur le genre pour cet age.\n");
 }
 else{
-nt filtre_genre;
+int filtre_genre;
 int filtre_type;
 printf("Choisissez un genre :\n");
 printf("0 - Tous\n");
