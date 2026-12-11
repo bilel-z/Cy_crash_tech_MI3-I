@@ -266,6 +266,7 @@ printf("0 - Tous\n");
 printf("1 - Conducteurs\n");
 printf("2 - Passagers\n");
 printf("3 - Pietons\n");
+scanf("%d, &filtre_type\n");
 if(filtre_type == 0 && filtre_genre == 0) {
 int nb_genre = age_stats.nb_femmes + age_stats.nb_hommes;
 int nb_types = age_stats.nb_conducteurs + age_stats.nb_passagers + age_stats.nb_pietons;
