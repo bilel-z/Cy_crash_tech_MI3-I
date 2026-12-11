@@ -78,6 +78,12 @@ int countc = 0;
 int countpr = 0;
 int countpn = 0;
 int countpe = 0;
+int count_hommes_conducteurs = 0;
+int count_hommes_passagers = 0;
+int count_hommes_pietons = 0;
+int count_femmes_conducteurs = 0;
+int count_femmes_passagers = 0;
+int count_femmes_pietons = 0;
 // Parcours de la première liste pour compter les victimes du même âge
 NAccident *temp = liste;
 while (temp != NULL) {
