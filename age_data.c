@@ -231,6 +231,18 @@ if(age_stats->nb_personnes == 0){
 printf("Aucune donnee disponible sur le genre pour cet age.\n");
 }
 else{
+nt filtre_genre;
+int filtre_type;
+printf("Choisissez un genre :\n");
+printf("0 - Tous\n");
+printf("1 - Hommes\n");
+printf("2 - Femmes\n");
+scanf("%d", &filtre_genre);
+printf("Choisissez un type de personne :\n");
+printf("0 - Tous\n");
+printf("1 - Conducteurs\n");
+printf("2 - Passagers\n");
+printf("3 - Pietons\n");
 }
 }
 else{
