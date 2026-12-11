@@ -330,7 +330,21 @@ float percent_femmes_passagers = (float) age_stats.nb_femmes_passagers / nb_cara
 float percent_femmes_pietons = (float) age_stats.nb_femmes_conducteurs / nb_carac_precises * 100;
 printf("Chez les %d ans : %.2f%% de conducteurs femmes, %.2f%% de passagers femmes et %.2f%% de pietons femmes.\n", age_choisi, percent_femmes_conducteurs, percent_femmes_passagers, percent_femmes_pietons);
 }
-
+else if(nb_genre == 2 || nb_types == 1){
+float percent_femmes_conducteurs = (float) age_stats.nb_femmes_conducteurs / nb_carac_precises * 100;
+printf("Chez les %d ans : %.2f%% de conducteurs femmes.\n", age_choisi, percent_femmes_conducteurs);
+}
+else if(nb_genre == 2 || nb_types == 2){
+float percent_femmes_passagers = (float) age_stats.nb_femmes_passagers / nb_carac_precises * 100;
+printf("Chez les %d ans : %.2f%% de passagers femmes.\n", age_choisi, percent_femmes_passagers);
+}
+else if(nb_genre == 2 || nb_types == 3){
+float percent_femmes_pietons = (float) age_stats.nb_femmes_pietons / nb_carac_pietons * 100;
+printf("Chez les %d ans : %.2f%% de pietons femmes.\n", age_choisi, percent_pietons_passagers);
+}
+else{
+printf("Les données que vous avez rentrez ne correspondent à rien.\n");
+}
 }
 }
 else{
