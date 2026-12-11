@@ -51,7 +51,7 @@ nouveau->suivant = liste ;
 liste = nouveau ;
 }
 // on a obtenu une liste chainée où chaque chainon est un accident avec l'âge et les autres caractéristiques qui nous interesse 
-// il faut donc faire une liste chainée où chaque chainon est un âge avec les caractéristiques moyennes associées à cet âge pour les accidents
+// il faut donc faire une liste chainée où chaque chainon est un âge avec les caractéristiques associées à cet âge pour les accidents
 NAccident *debut_liste = liste ;
 NAge *liste2 = NULL;
 while (liste != NULL) {
