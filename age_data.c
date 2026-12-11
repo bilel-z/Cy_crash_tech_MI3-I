@@ -268,6 +268,9 @@ printf("3 - Pietons\n");
 if(filtre_type == 0 && filtre_genre == 0) {
 int nb_genre = age_stats.nb_femmes + age_stats.nb_hommes;
 int nb_types = age_stats.nb_conducteurs + age_stats.nb_passagers + age_stats.nb_pietons;
+if(nb_genre == 0 || nb_types == 0){
+printf("Aucune donnee disponible sur le genre pour cet age.\n");
+}
 float percent_conducteurs = (float) age_stats.nb_conducteurs / nb_types * 100;
 float percent_passagers = (float) age_stats.nb_passagers / nb_types * 100;
 float percent_pietons = (float) age_stats.nb_pietons / nb_types * 100;
