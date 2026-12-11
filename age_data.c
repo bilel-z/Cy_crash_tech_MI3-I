@@ -159,6 +159,7 @@ debut_liste = debut_liste->suivant ;
 free(temp) ;
 }
 // Maintenant nous allons demander ce que l'utilisateur veut faire avec ces données
+do{
 printf("Que voulez-vous savoir ?\n") ;
 int sa ;
 printf("Voulez vous consulter des statistiques sur le genre par âge (dans ce cas rentré 0), des statistiques sur le type de personnes par âge (dans ce cas rentré 1) ou bien souhaitez vous les 2 en même temps (dans ce cas rentré 2) ?\n") ;
@@ -350,5 +351,9 @@ printf("Les données que vous avez rentrez ne correspondent à rien.\n");
 else{
 printf("Choix invalide.\n") ;
 }
+inr restart;
+printf("Voulez vous continuer ? Rentrer 1 si oui.\n");
+scanf("%d");
+} while(restart == 1);
 fclose(f) ;
 }
