@@ -271,6 +271,7 @@ int nb_types = age_stats.nb_conducteurs + age_stats.nb_passagers + age_stats.nb_
 if(nb_genre == 0 || nb_types == 0){
 printf("Aucune donnee disponible sur le genre pour cet age.\n");
 }
+else{
 float percent_conducteurs = (float) age_stats.nb_conducteurs / nb_types * 100;
 float percent_passagers = (float) age_stats.nb_passagers / nb_types * 100;
 float percent_pietons = (float) age_stats.nb_pietons / nb_types * 100;
@@ -278,6 +279,7 @@ float percent_hommes = (float) age_stats.nb_hommes / nb_genre * 100;
 float percent_femmes = (float) age_stats.nb_femmes / nb_genre * 100;
 printf("Chez les %d ans : %.2f%% de conducteurs, %.2f%% de passagers et %.2f%% de pietons.\n", age_choisi, percent_conducteurs, percent_passagers, percent_pietons);
 printf("Chez les %d ans, il y a %.2f%% d'hommes et %.2f%% de femmes.\n", age_choisi, percent_hommes, percent_femmes);
+}
 }
 }
 }
