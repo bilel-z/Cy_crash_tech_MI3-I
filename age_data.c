@@ -175,13 +175,11 @@ printf("Chez les %d ans, il y a %.2f%% d'hommes et %.2f%% de femmes.\n", age_cho
 }
 else if (filtre_genre == 1) {
  float percent_hommes = (float) age_stats.nb_hommes / nb_genre * 100;
-printf("Chez les %d ans, il y a %.2f%% d'hommes.\n",
- age_choisi, percent_hommes);
+printf("Chez les %d ans, il y a %.2f%% d'hommes.\n", age_choisi, percent_hommes);
 }
 else if (filtre_genre == 2) {
 float percent_femmes = (float) age_stats.nb_femmes / nb_genre * 100;
-printf("Chez les %d ans, il y a %.2f%% de femmes.\n",
-age_choisi, percent_femmes);
+printf("Chez les %d ans, il y a %.2f%% de femmes.\n", age_choisi, percent_femmes);
 }
 else {
 printf("Choix invalide.\n");
