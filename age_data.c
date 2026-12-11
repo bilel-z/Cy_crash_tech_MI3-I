@@ -88,6 +88,24 @@ int count_femmes_pietons = 0;
 NAccident *temp = liste;
 while (temp != NULL) {
 if (a == temp->age) {
+if(temp->genre == 1 && temp->type_de_personnes == 2){
+count_hommes_passagers++;
+}
+else if(temp->genre == 1 && temp->type_de_personnes == 1){
+count_hommes_conducteurs++;
+}
+else if(temp->genre == 1 && temp->type_de_personnes == 3){
+count_hommes_pietons++;
+}
+else if(temp->genre == 2 && temp->type_de_personnes == 1){
+count_femmes_conducteurs++;
+}
+else if(temp->genre == 2 && temp->type_de_personnes == 2){
+count_femmes_passagers++;
+}
+else if(temp->genre == 2 && temp->type_de_personnes == 3){
+count_femmes_pietons++;
+}
 if (temp->genre == 2) {
 countf++;
 }
