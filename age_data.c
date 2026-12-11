@@ -168,9 +168,12 @@ printf("0 - Tous\n");
 printf("1 - Hommes\n");
 printf("2 - Femmes\n");
 scanf("%d", &filtre_genre);
+if(filtre_genre == 0){
 float percent_hommes = (float) age_stats.nb_hommes / nb_genre * 100;
 float percent_femmes = (float) age_stats.nb_femmes / nb_genre * 100;
 printf("Chez les %d ans, il y a %.2f%% d'hommes et %.2f%% de femmes.\n", age_choisi, percent_hommes, percent_femmes);
+}
+
 }
 }
 else if(sa == 1){
