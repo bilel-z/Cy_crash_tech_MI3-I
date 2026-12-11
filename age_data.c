@@ -112,7 +112,7 @@ free(temp);
 while(liste2 != NULL){
 NAge *temp = liste2;
 liste2 = liste2->suivant;
-free(temp)
+free(temp);
 }
 fclose(f);
 return;
