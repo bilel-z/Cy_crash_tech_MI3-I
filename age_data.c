@@ -249,7 +249,8 @@ printf("Choix invalide.\n");
 }
 else if(sa == 2){
 //données sur le genre et le type de personnes
-if(age_stats->nb_personnes == 0){
+int nb_crarac_precises = age_stats.nb_hommes_conducteurs + age_stats.nb_hommes_passagers + age_stats.nb_hommes_pietons; + age_stats.nb_femmes_conducteurs + age_stats.nb_femmes_passagers + age_stats.nb_femmes_pietons;
+if(nb_crarac_precises == 0){
 printf("Aucune donnee disponible sur le genre pour cet age.\n");
 }
 else{
