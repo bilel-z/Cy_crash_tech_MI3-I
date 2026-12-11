@@ -265,7 +265,17 @@ printf("0 - Tous\n");
 printf("1 - Conducteurs\n");
 printf("2 - Passagers\n");
 printf("3 - Pietons\n");
-
+if(filtre_type == 0 && filtre_genre == 0) {
+int nb_genre = age_stats.nb_femmes + age_stats.nb_hommes;
+int nb_types = age_stats.nb_conducteurs + age_stats.nb_passagers + age_stats.nb_pietons;
+float percent_conducteurs = (float) age_stats.nb_conducteurs / nb_types * 100;
+float percent_passagers = (float) age_stats.nb_passagers / nb_types * 100;
+float percent_pietons = (float) age_stats.nb_pietons / nb_types * 100;
+float percent_hommes = (float) age_stats.nb_hommes / nb_genre * 100;
+float percent_femmes = (float) age_stats.nb_femmes / nb_genre * 100;
+printf("Chez les %d ans : %.2f%% de conducteurs, %.2f%% de passagers et %.2f%% de pietons.\n", age_choisi, percent_conducteurs, percent_passagers, percent_pietons);
+printf("Chez les %d ans, il y a %.2f%% d'hommes et %.2f%% de femmes.\n", age_choisi, percent_hommes, percent_femmes);
+}
 }
 }
 else{
