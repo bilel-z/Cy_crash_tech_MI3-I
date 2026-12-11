@@ -243,6 +243,7 @@ printf("0 - Tous\n");
 printf("1 - Conducteurs\n");
 printf("2 - Passagers\n");
 printf("3 - Pietons\n");
+
 }
 }
 else{
