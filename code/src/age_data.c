@@ -179,11 +179,25 @@ int sa ;
 printf("Voulez vous consulter des statistiques sur le genre par âge (dans ce cas rentré 0), des statistiques sur le type de personnes par âge (dans ce cas rentré 1) ou bien souhaitez vous les 2 en même temps (dans ce cas rentré 2) ?\n") ;
 if(scanf("%d", &sa) != 1){
 printf("Saisie invalide.\n");
+while(liste2 != NULL){
+NAge *temp = liste2;
+liste2 = liste2->suivant;
+free(temp);
+}
+fclose(f);
+return;
 }
 int age_choisi ;
 printf("Rentrez un âge.\n") ;
 if(scanf("%d", &age_choisi) != 1){
 printf("Saisie invalide.\n");
+while(liste2 != NULL){
+NAge *temp = liste2;
+liste2 = liste2->suivant;
+free(temp);
+}
+fclose(f);
+return;
 }
 NAge *parcours = liste2 ;
 NAge age_stats ;
@@ -212,6 +226,13 @@ printf("1 - Hommes\n");
 printf("2 - Femmes\n");
 if(scanf("%d", &filtre_genre) != 1){
 printf("Saisie invalide.\n");
+while(liste2 != NULL){
+NAge *temp = liste2;
+liste2 = liste2->suivant;
+free(temp);
+}
+fclose(f);
+return;
 }
 if(filtre_genre == 0){
 float percent_hommes = (float) age_stats.nb_hommes / nb_genre * 100;
@@ -246,6 +267,13 @@ printf("2 - Passagers\n");
 printf("3 - Pietons\n");
 if(scanf("%d", &filtre_type) != 1){
 printf("Saisie invalide.\n");
+while(liste2 != NULL){
+NAge *temp = liste2;
+liste2 = liste2->suivant;
+free(temp);
+}
+fclose(f);
+return;
 }
 if(filtre_type == 0) {
 float percent_conducteurs = (float) age_stats.nb_conducteurs / nb_types * 100;
@@ -285,6 +313,13 @@ printf("1 - Hommes\n");
 printf("2 - Femmes\n");
 if(scanf("%d", &filtre_genre) != 1){
 printf("Saisie invalide.\n");
+while(liste2 != NULL){
+NAge *temp = liste2;
+liste2 = liste2->suivant;
+free(temp);
+}
+fclose(f);
+return;
 }
 printf("Choisissez un type de personne :\n");
 printf("0 - Tous\n");
@@ -293,6 +328,13 @@ printf("2 - Passagers\n");
 printf("3 - Pietons\n");
 if(scanf("%d", &filtre_type) != 1){
 printf("Saisie invalide.\n");
+while(liste2 != NULL){
+NAge *temp = liste2;
+liste2 = liste2->suivant;
+free(temp);
+}
+fclose(f);
+return;
 }
 if(filtre_type == 0 && filtre_genre == 0) {
 int nb_genre = age_stats.nb_personnes;
@@ -380,6 +422,13 @@ printf("Choix invalide.\n") ;
 printf("Voulez vous continuer ? Rentrer 1 si oui.\n");
 if(scanf("%d", &restart) != 1){
 printf("Saisie invalide.\n");
+while(liste2 != NULL){
+NAge *temp = liste2;
+liste2 = liste2->suivant;
+free(temp);
+}
+fclose(f);
+return;
 }
 } while(restart == 1);
 while(liste2 != NULL){
