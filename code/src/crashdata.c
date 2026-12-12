@@ -58,6 +58,20 @@ char *lireLigne(FILE *fichier) {
     return buffer;
 }
 
+int lireEntier(long long *val) {
+    int c;
+
+    if (scanf("%lld", val) != 1) {
+        while ((c = getchar()) != '\n' && c != EOF);
+        return 0;
+    }
+
+    c = getchar();
+    if (c == '\n' || c == EOF) return 1;
+
+    while (c != '\n' && c != EOF) c = getchar();
+    return 0;
+}
 /*Utilitaires AVL */
 
 static int max(int a, int b) { return a > b ? a : b; }
