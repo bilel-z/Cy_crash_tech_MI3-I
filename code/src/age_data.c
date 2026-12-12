@@ -172,7 +172,7 @@ debut_liste = debut_liste->suivant ;
 free(temp) ;
 }
 // Maintenant nous allons demander ce que l'utilisateur veut faire avec ces données
-int restart;
+int restart = 0;
 do{
 printf("Que voulez-vous savoir ?\n") ;
 int sa ;
