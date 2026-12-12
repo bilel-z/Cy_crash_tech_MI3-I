@@ -23,9 +23,9 @@ age_data(fichier) ;
 else if(strcmp(mode, "CRASH_DATA") == 0){
 avl_crash *racine = chargerCrashData(argv[2]);
 
-    int annee;
+    long long annee;
     long long collision;
-    int continuer = 1;
+    long long continuer = 1;
     while (continuer == 1) {
         printf("Annee : ");
         if (!lireEntier(&annee)) {
