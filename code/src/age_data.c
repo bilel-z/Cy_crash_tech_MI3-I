@@ -222,7 +222,7 @@ else if(sa == 1){
 //données sur le type de personnes
 int nb_types = age_stats.nb_personnes;
 if (nb_types == 0) {
-printf("Aucune donnee disponible sur le genre pour cet age.\n");
+printf("Aucune donnee disponible sur le type de personnes pour cet age.\n");
 }
 else{
 int filtre_type;
