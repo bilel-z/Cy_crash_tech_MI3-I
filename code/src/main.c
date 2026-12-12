@@ -14,14 +14,14 @@ return 1 ;
 char *mode = argv[1] ;
 char *fichier = argv[2] ;
 // traitement du fichier en fonction du mode choisi
-if(strcmp(mode,"year") == 0){
+if(strcmp(mode,"YEAR_DATA") == 0){
 year_data(fichier) ;
 }
-else if(strcmp(mode, "age") == 0){
+else if(strcmp(mode, "AGE_DATA") == 0){
 age_data(fichier) ;
 }
-else if(strcmp(mode, "crash") == 0){
-avl_crash*racine=chargerCrashData(argv[1]);
+else if(strcmp(mode, "CRASH_DATA") == 0){
+avl_crash *racine = chargerCrashData(fichier);
     int annee;
     long long collision;
     printf("Annee:");
