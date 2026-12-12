@@ -1,5 +1,5 @@
-#ifndef PROTOTYPES.H 
-#define PROTOTYPES.H 
+#ifndef PROTOTYPES_H 
+#define PROTOTYPES_H 
 typedef struct NAccident{ // structure qui représente un accident/victime (utilisé dans age_data.h)
 int age ;
 int type_de_personnes ;
