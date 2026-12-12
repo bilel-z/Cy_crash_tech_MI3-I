@@ -361,5 +361,10 @@ printf("Choix invalide.\n") ;
 printf("Voulez vous continuer ? Rentrer 1 si oui.\n");
 scanf("%d", &restart);
 } while(restart == 1);
+while(liste2 != NULL){
+NAge *temp = liste2;
+liste2 = liste2->suivant;
+free(temp);
+}
 fclose(f) ;
 }
