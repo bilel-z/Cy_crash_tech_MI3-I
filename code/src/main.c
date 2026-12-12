@@ -21,7 +21,7 @@ else if(strcmp(mode, "AGE_DATA") == 0){
 age_data(fichier) ;
 }
 else if(strcmp(mode, "CRASH_DATA") == 0){
-avl_crash *racine = chargerCrashData(argv[2]);
+avl_crash *racine = chargerCrashData(fichier);
 
     long long annee;
     long long collision;
