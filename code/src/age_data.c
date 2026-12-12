@@ -353,7 +353,7 @@ else{
 printf("Choix invalide.\n") ;
 }
 printf("Voulez vous continuer ? Rentrer 1 si oui.\n");
-scanf("%d");
+scanf("%d", &restart);
 } while(restart == 1);
 fclose(f) ;
 }
