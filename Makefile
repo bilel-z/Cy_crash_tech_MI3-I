@@ -1,7 +1,7 @@
 CC = gcc
 CFLAGS = -Wall -Wextra -std=c99
 TARGET = crashTech
-# Compatible avec le depot GitHub et un dossier local a plat.
+
 ifneq ($(wildcard code/src/main.c),)
 SRC_DIR = code/src
 INC_DIR = code/include
