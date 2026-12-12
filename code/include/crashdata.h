@@ -37,6 +37,7 @@ FILE *ouvrirFichier(char *nom_fichier);
 void fermerFichier(FILE *fichier);
 int estVide(char *s);
 char *lireLigne(FILE *fichier);
+int lireEntier(long long *val);
 
 
 void error(int code);
