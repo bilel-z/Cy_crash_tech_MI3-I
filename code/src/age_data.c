@@ -347,7 +347,7 @@ float percent_femmes_passagers = (float) age_stats.nb_femmes_passagers / nb_cara
 printf("Chez les %d ans : %.2f%% de passagers femmes.\n", age_choisi, percent_femmes_passagers);
 }
 else if(filtre_genre == 2 && filtre_type == 3){
-float percent_femmes_pietons = (float) age_stats.nb_femmes_pietons / nb_carac_pietons * 100;
+float percent_femmes_pietons = (float) age_stats.nb_femmes_pietons / nb_carac_precises * 100;
 printf("Chez les %d ans : %.2f%% de pietons femmes.\n", age_choisi, percent_pietons_passagers);
 }
 else{
