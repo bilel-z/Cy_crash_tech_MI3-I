@@ -258,6 +258,7 @@ printf("Choix invalide.\n");
 else if(sa == 2){
 //données sur le genre et le type de personnes
 int nb_carac_precises = age_stats.nb_personnes;
+if(nb_carac_precises){
 printf("Aucune données disponible sur le genre et le type en même temps pour cet age.\n");
 }
 else{
