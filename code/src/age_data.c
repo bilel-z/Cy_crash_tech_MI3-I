@@ -36,6 +36,7 @@ switch(indice){ // on remplit les variables avec les colonnes qui leur correspon
 indice++ ;
 colonne = strtok(NULL, ";");
 }
+if(annee > 0 && annee_naissance > 0){
 int age = annee - annee_naissance ;
 NAccident *nouveau = malloc(sizeof(NAccident)) ;
 if(nouveau == NULL){
@@ -52,6 +53,7 @@ nouveau->type_de_personnes = type ;
 nouveau->genre = genre ;
 nouveau->suivant = liste ;
 liste = nouveau ;
+}
 }
 // on a obtenu une liste chainée où chaque chainon est un accident avec l'âge et les autres caractéristiques qui nous interesse 
 // il faut donc faire une liste chainée où chaque chainon est un âge avec les caractéristiques associées à cet âge pour les accidents
