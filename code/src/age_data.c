@@ -1,3 +1,6 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
 #include "prototypes.h"
 void age_data(char *fichier){
 FILE *f = fopen(fichier, "r") ; // ouverture du fichier en mode lecture 
