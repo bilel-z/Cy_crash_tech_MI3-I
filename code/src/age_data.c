@@ -291,11 +291,11 @@ printf("Chez les %d ans : %.2f%% de conducteurs, %.2f%% de passagers et %.2f%% d
 printf("Chez les %d ans, il y a %.2f%% d'hommes et %.2f%% de femmes.\n", age_choisi, percent_hommes, percent_femmes);
 float percent_hommes_conducteurs = (float) age_stats.nb_hommes_conducteurs / nb_carac_precises * 100;
 float percent_hommes_passagers = (float) age_stats.nb_hommes_passagers / nb_carac_precises * 100;
-float percent_hommes_pietons = (float) age_stats.nb_hommes_conducteurs / nb_carac_precises * 100;
+float percent_hommes_pietons = (float) age_stats.nb_hommes_pietons / nb_carac_precises * 100;
 printf("Chez les %d ans : %.2f%% de conducteurs hommes, %.2f%% de passagers hommes et %.2f%% de pietons hommes.\n", age_choisi, percent_hommes_conducteurs, percent_hommes_passagers, percent_hommes_pietons);
 float percent_femmes_conducteurs = (float) age_stats.nb_femmes_conducteurs / nb_carac_precises * 100;
 float percent_femmes_passagers = (float) age_stats.nb_femmes_passagers / nb_carac_precises * 100;
-float percent_femmes_pietons = (float) age_stats.nb_femmes_conducteurs / nb_carac_precises * 100;
+float percent_femmes_pietons = (float) age_stats.nb_femmes_pietons / nb_carac_precises * 100;
 printf("Chez les %d ans : %.2f%% de conducteurs femmes, %.2f%% de passagers femmes et %.2f%% de pietons femmes.\n", age_choisi, percent_femmes_conducteurs, percent_femmes_passagers, percent_femmes_pietons);
 }
 }
