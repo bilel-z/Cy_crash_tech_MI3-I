@@ -38,7 +38,7 @@ colonne = strtok(NULL, ";");
 }
 if(annee > 0 && annee_naissance > 0){
 int age = annee - annee_naissance ;
-if(age => 0 && age <= 130){
+if(age >= 0 && age <= 130){
 NAccident *nouveau = malloc(sizeof(NAccident)) ;
 if(nouveau == NULL){
 while(liste != NULL){
