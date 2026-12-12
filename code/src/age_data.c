@@ -309,7 +309,7 @@ float percent_hommes_passagers = (float) age_stats.nb_hommes_passagers / nb_cara
 float percent_femmes_passagers = (float) age_stats.nb_femmes_passagers / nb_carac_precises * 100;
 printf("Chez les %d ans : %.2f%% de passagers femmes, %.2f%% de passagers hommes.\n", age_choisi, percent_femmes_passagers, percent_hommes_passagers);
 }
-else if(filtre_genre == 0 && filtre_types == 3){
+else if(filtre_genre == 0 && filtre_type == 3){
 float percent_hommes_pietons = (float) age_stats.nb_hommes_pietons / nb_carac_precises * 100;
 float percent_femmes_pietons = (float) age_stats.nb_pietons / nb_carac_precises * 100;
 printf("Chez les %d ans : %.2f%% de pietons femmes, %.2f%% de pietons hommes.\n", age_choisi, percent_femmes_pietons, percent_hommes_pietons);
@@ -324,7 +324,7 @@ else if(filtre_genre == 1 && filtre_type == 1){
 float percent_hommes_conducteurs = (float) age_stats.nb_hommes_conducteurs / nb_carac_precises * 100;
 printf("Chez les %d ans : %.2f%% de conducteurs hommes.\n", age_choisi, percent_hommes_conducteurs);
 }
-else if(filtre_genre == 1 || filtre_type == 2){
+else if(filtre_genre == 1 && filtre_type == 2){
 float percent_hommes_passagers = (float) age_stats.nb_hommes_passagers / nb_carac_precises * 100;
 printf("Chez les %d ans : %.2f%% de passagers hommes.\n", age_choisi, percent_hommes_passagers);
 }
