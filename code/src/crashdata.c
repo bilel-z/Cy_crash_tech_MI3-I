@@ -151,7 +151,7 @@ long long calculerIdAccident(int annee, long long collision_id) {
     return (long long)annee * 100000000LL + collision_id;
 }
 
-/* ---------- Véhicules et victimes ---------- */
+/*  Véhicules et victimes */
 
 vehicule *TrouverOuAjouterVehicule(avl_crash *acc, char *id_veh, int purpose) {
     for (vehicule *v = acc->pListeVehicules; v != NULL; v = v->pnext) {
@@ -234,14 +234,7 @@ avl_crash *chargerCrashData(char *nom_fichier) {
         }
 
         int naissance = atoi(birth);
-        if (naissance <= 0) {
-            free(ligne);
-            libererAVL(racine);
-            fermerFichier(f);
-            error(105);
-            return NULL;
-        }
-        int age = annee - naissance;
+        int age =(naissance<=0)? -1: annee-naissance;
 
         vehicule *v = TrouverOuAjouterVehicule(acc, veh, atoi(purpose));
         ajouterVictime(v, atoi(user_type), atoi(gender), age, atoi(severity));
