@@ -11,14 +11,14 @@ void error(int code) {
 FILE *ouvrirFichier(char *nom_fichier) {
     FILE *fichier = fopen(nom_fichier, "r");
     if (fichier == NULL) {
-        exit(101);
+        error(101);
     }
     return fichier;
 }
 
 void fermerFichier(FILE *fichier) {
     if (fclose(fichier) != 0) {
-        exit(102);
+        error(102);
     }
 }
 
@@ -31,7 +31,7 @@ char *lireLigne(FILE *fichier) {
     unsigned int capacite = 256;
     char *buffer = malloc(capacite);
     if (buffer == NULL) {
-        return NULL;
+        error(103);
     }
 
     unsigned int position = 0;
@@ -42,7 +42,7 @@ char *lireLigne(FILE *fichier) {
             char *tmp = realloc(buffer, capacite);
             if (tmp == NULL) {
                 free(buffer);
-                return NULL;
+                error(103);
             }
             buffer = tmp;
         }
@@ -79,7 +79,7 @@ static int min(int a, int b) { return a < b ? a : b; }
 
 avl_crash *creerNoeud(long long id_accident) {
     avl_crash *n = malloc(sizeof(avl_crash));
-    if (n == NULL) exit(103);
+    if (n == NULL) error(104);
     n->id_accident = id_accident;
     n->equilibre = 0;
     n->pGauche = NULL;
@@ -177,7 +177,7 @@ vehicule *TrouverOuAjouterVehicule(avl_crash *acc, char *id_veh, int purpose) {
         }
     }
     vehicule *v = malloc(sizeof(vehicule));
-    if (v == NULL) exit(3);
+    if (v == NULL) error(105);
     strncpy(v->vehicule, id_veh, sizeof(v->vehicule) - 1);
     v->vehicule[sizeof(v->vehicule) - 1] = '\0';
     v->pListeVictimes = NULL;
@@ -189,7 +189,7 @@ vehicule *TrouverOuAjouterVehicule(avl_crash *acc, char *id_veh, int purpose) {
 
 void ajouterVictime(vehicule *v, int type, int genre, int age, int gravite) {
     victime *n = malloc(sizeof(victime));
-    if (n == NULL) exit(4);
+    if (n == NULL) error(106);
     n->type = type;
     n->genre = genre;
     n->age = age;
