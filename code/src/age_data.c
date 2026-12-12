@@ -148,6 +148,12 @@ nouveau2->nb_hommes = counth;
 nouveau2->nb_conducteurs = countc;
 nouveau2->nb_passagers = countpr;
 nouveau2->nb_pietons = countpn;
+nouveau2->nb_hommes_conducteurs = count_hommes_conducteurs;
+nouveau2->nb_hommes_passagers = count_hommes_passagers;
+nouveau2->nb_hommes_pietons = count_hommes_pietons;
+nouveau2->nb_femmes_conducteurs = count_femmes_conducteurs;
+nouveau2->nb_femmes_passagers = count_femmes_passagers;
+nouveau2->nb_femmes_pietons = count_femmes_pietons ;
 nouveau2->suivant = liste2;
 liste2 = nouveau2;
 // Passage au maillon suivant de NAccident
