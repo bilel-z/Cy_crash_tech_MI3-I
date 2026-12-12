@@ -21,14 +21,29 @@ else if(strcmp(mode, "AGE_DATA") == 0){
 age_data(fichier) ;
 }
 else if(strcmp(mode, "CRASH_DATA") == 0){
-avl_crash *racine = chargerCrashData(fichier);
+avl_crash *racine = chargerCrashData(argv[1]);
+
     int annee;
     long long collision;
-    printf("Annee:");
-    scanf("%d",&annee);
-    printf("Collision id:");
-    scanf("%lld",&collision);
-    afficherAccident(rechercherAccident(racine, calculerIdAccident(annee, collision)));
+    int continuer = 1;
+    while (continuer == 1) {
+        printf("Annee : ");
+        if (!lireEntier(&annee)) {
+            printf("Entree invalide.\n");
+            break;
+        }
+        printf("Collision id : ");
+        if (!lireEntier(&collision)) {
+            printf("Entree invalide.\n");
+            break;
+        }
+
+        afficherAccident(rechercherAccident(racine, calculerIdAccident((int)annee, collision)));
+
+        printf("Continuer ? (1 = oui, autre = non) : ");
+        if (!lireEntier(&continuer)) continuer = 0;
+    }
+
     libererAVL(racine);
     return 0;
 }
