@@ -75,5 +75,9 @@ Le programme a été testé sur les fichiers CSV fournis, notamment :
 
 - `cy_crash_tech_big_sorted.csv`
 - `cy_crash_tech_big_shuffled.csv`
+- `cy_crash_tech_small_sorted.csv`
+- `cy_crash_tech_small_shuffled.csv`
+- `cy_crash_tech_small2_sorted.csv`
+- `cy_crash_tech_small2_shuffled.csv`
 
 Les trois modes ont été exécutés sur le fichier trié. Les statistiques obtenues avec YEAR_DATA pour l'année 2006 sont identiques sur les fichiers trié et mélangé.
