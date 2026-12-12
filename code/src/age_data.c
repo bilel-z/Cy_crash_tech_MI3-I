@@ -173,10 +173,14 @@ do{
 printf("Que voulez-vous savoir ?\n") ;
 int sa ;
 printf("Voulez vous consulter des statistiques sur le genre par âge (dans ce cas rentré 0), des statistiques sur le type de personnes par âge (dans ce cas rentré 1) ou bien souhaitez vous les 2 en même temps (dans ce cas rentré 2) ?\n") ;
-scanf("%d", &sa) ;
+if(scanf("%d", &sa) != 1){
+printf("Saisie invalide.\n");
+}
 int age_choisi ;
 printf("Rentrez un âge.\n") ;
-scanf("%d", &age_choisi) ;
+if(scanf("%d", &age_choisi) != 1){
+printf("Saisie invalide.\n");
+}
 NAge *parcours = liste2 ;
 NAge age_stats ;
 int trouve = 0 ;
@@ -202,14 +206,16 @@ printf("Choisissez un genre :\n");
 printf("0 - Tous\n");
 printf("1 - Hommes\n");
 printf("2 - Femmes\n");
-scanf("%d", &filtre_genre);
+if(scanf("%d", &filtre_genre) != 1){
+printf("Saisie invalide.\n");
+}
 if(filtre_genre == 0){
 float percent_hommes = (float) age_stats.nb_hommes / nb_genre * 100;
 float percent_femmes = (float) age_stats.nb_femmes / nb_genre * 100;
 printf("Chez les %d ans, il y a %.2f%% d'hommes et %.2f%% de femmes.\n", age_choisi, percent_hommes, percent_femmes);
 }
 else if (filtre_genre == 1) {
- float percent_hommes = (float) age_stats.nb_hommes / nb_genre * 100;
+float percent_hommes = (float) age_stats.nb_hommes / nb_genre * 100;
 printf("Chez les %d ans, il y a %.2f%% d'hommes.\n", age_choisi, percent_hommes);
 }
 else if (filtre_genre == 2) {
@@ -234,7 +240,9 @@ printf("0 - Tous\n");
 printf("1 - Conducteurs\n");
 printf("2 - Passagers\n");
 printf("3 - Pietons\n");
-scanf("%d", &filtre_type);
+if(scanf("%d", &filtre_type) != 1){
+printf("Saisie invalide.\n");
+}
 if(filtre_type == 0) {
 float percent_conducteurs = (float) age_stats.nb_conducteurs / nb_types * 100;
 float percent_passagers = (float) age_stats.nb_passagers / nb_types * 100;
@@ -271,13 +279,17 @@ printf("Choisissez un genre :\n");
 printf("0 - Tous\n");
 printf("1 - Hommes\n");
 printf("2 - Femmes\n");
-scanf("%d", &filtre_genre);
+if(scanf("%d", &filtre_genre) != 1){
+printf("Saisie invalide.\n");
+}
 printf("Choisissez un type de personne :\n");
 printf("0 - Tous\n");
 printf("1 - Conducteurs\n");
 printf("2 - Passagers\n");
 printf("3 - Pietons\n");
-scanf("%d", &filtre_type);
+if(scanf("%d", &filtre_type) != 1){
+printf("Saisie invalide.\n");
+}
 if(filtre_type == 0 && filtre_genre == 0) {
 int nb_genre = age_stats.nb_personnes;
 int nb_types = age_stats.nb_personnes;
@@ -362,7 +374,9 @@ else{
 printf("Choix invalide.\n") ;
 }
 printf("Voulez vous continuer ? Rentrer 1 si oui.\n");
-scanf("%d", &restart);
+if(scanf("%d", &restart) != 1){
+printf("Saisie invalide.\n");
+}
 } while(restart == 1);
 while(liste2 != NULL){
 NAge *temp = liste2;
