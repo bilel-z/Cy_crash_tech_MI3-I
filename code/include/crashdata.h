@@ -9,31 +9,28 @@
 #define SEP ";"   /* séparateur du CSV*/
 #endif
 
-
-typedef struct avl_crash avl_crash;
-
-struct victime {
+typedef struct victime {
     int type;
     int genre;
     int age;
     int gravite;
-    victime *pnext;
-}victime;
+    struct victime *pnext;
+} victime;
 
-struct vehicule {
-    char vehicule[4];          
+typedef struct vehicule {
+    char vehicule[4];
     int purpose;
-    vehicule *pnext;
+    struct vehicule *pnext;
     victime *pListeVictimes;
-}vehicule;
+} vehicule;
 
-struct avl_crash {
+typedef struct avl_crash {
     long long id_accident;
     int equilibre;
-    avl_crash *pGauche;
-    avl_crash *pDroit;
+    struct avl_crash *pGauche;
+    struct avl_crash *pDroit;
     vehicule *pListeVehicules;
-}avl_crash;
+} avl_crash;
 
 /* Fichiers */
 FILE *ouvrirFichier(char *nom_fichier);
