@@ -189,7 +189,7 @@ if(trouve == 0){
 printf("Cette âge n'existe pas.\n") ;
 }
 else if(sa == 0){
-int nb_genre = age_stats.nb_femmes + age_stats.nb_hommes;
+int nb_genre = age_stats.nb_personnes;
 if (nb_genre == 0) {
 printf("Aucune donnee disponible sur le genre pour cet age.\n");
 }
@@ -220,7 +220,7 @@ printf("Choix invalide.\n");
 }
 else if(sa == 1){
 //données sur le type de personnes
-int nb_types = age_stats.nb_conducteurs + age_stats.nb_passagers + age_stats.nb_pietons;
+int nb_types = age_stats.nb_personnes;
 if (nb_types == 0) {
 printf("Aucune donnee disponible sur le genre pour cet age.\n");
 }
@@ -257,8 +257,7 @@ printf("Choix invalide.\n");
 }
 else if(sa == 2){
 //données sur le genre et le type de personnes
-int nb_carac_precises = age_stats.nb_hommes_conducteurs + age_stats.nb_hommes_passagers + age_stats.nb_hommes_pietons + age_stats.nb_femmes_conducteurs + age_stats.nb_femmes_passagers + age_stats.nb_femmes_pietons;
-if(nb_carac_precises == 0){
+int nb_carac_precises = age_stats.nb_personnes;
 printf("Aucune données disponible sur le genre et le type en même temps pour cet age.\n");
 }
 else{
@@ -276,8 +275,8 @@ printf("2 - Passagers\n");
 printf("3 - Pietons\n");
 scanf("%d", &filtre_type);
 if(filtre_type == 0 && filtre_genre == 0) {
-int nb_genre = age_stats.nb_femmes + age_stats.nb_hommes;
-int nb_types = age_stats.nb_conducteurs + age_stats.nb_passagers + age_stats.nb_pietons;
+int nb_genre = age_stats.nb_personnes;
+int nb_types = age_stats.nb_personnes;
 if(nb_genre == 0 || nb_types == 0){
 printf("Aucune donnee disponible sur le genre pour cet age.\n");
 }
