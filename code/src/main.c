@@ -21,8 +21,18 @@ else if(strcmp(mode, "age") == 0){
 age_data(fichier) ;
 }
 else if(strcmp(mode, "crash") == 0){
-crash_data(fichier) ;
+avl_crash*racine=chargerCrashData(argv[1]);
+    int annee;
+    long long collision;
+    printf("Annee:");
+    scanf("%d",&annee);
+    printf("Collision id:");
+    scanf("%lld",&collision);
+    afficherAccident(rechercherAccident(racine, calculerIdAccident(annee, collision)));
+    libererAVL(racine);
+    return 0;
 }
+
 else{
 printf("Mode n'existe pas. Erreur.\n") ;
 return 1 ;
