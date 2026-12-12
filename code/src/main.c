@@ -3,8 +3,8 @@
 #include <string.h>
 #include "prototypes.h"
 #include "year_data.h"
-#include "age_data.h"
-#include "crash_data.h"
+#include "crashdata.h"
+void age_data(char *fichier);
 int main(int argc, char *argv[]){ //vérification que le nombre de paramètres est le bon
 if(argc != 3){
 printf("Erreur. Les arguments sont invalides\n");
