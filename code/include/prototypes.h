@@ -24,3 +24,5 @@ int nb_femmes_passagers;
 int nb_femmes_pietons;
 struct NAge *suivant ;
 } NAge ;
+
+#endif
