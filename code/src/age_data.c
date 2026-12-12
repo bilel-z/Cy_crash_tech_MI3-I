@@ -159,6 +159,7 @@ debut_liste = debut_liste->suivant ;
 free(temp) ;
 }
 // Maintenant nous allons demander ce que l'utilisateur veut faire avec ces données
+int restart;
 do{
 printf("Que voulez-vous savoir ?\n") ;
 int sa ;
@@ -351,7 +352,6 @@ printf("Les données que vous avez rentrez ne correspondent à rien.\n");
 else{
 printf("Choix invalide.\n") ;
 }
-inr restart;
 printf("Voulez vous continuer ? Rentrer 1 si oui.\n");
 scanf("%d");
 } while(restart == 1);
